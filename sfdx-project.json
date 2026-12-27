@@ -1,0 +1,15 @@
+{
+  "packageDirectories": [
+    {
+      "path": "packages/core",
+      "default": true
+    },
+    {
+      "path": "packages/agentforce"
+    }
+  ],
+  "name": "agentforce-data360-architecture",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "68.0"
+}
